@@ -51,7 +51,7 @@ Assurez-vous que le texte mentionne explicitement « créée par Précieux Okita
   · Un script ou des instructions pour remplacer automatiquement toutes les chaînes “Kotatsu” par “Yomi” dans les ressources et les fichiers Kotlin/Java.
   · La logique de changement de thème (clair, sombre, sépia) avec sauvegarde du choix utilisateur.
 · L’interface doit être identique à celle de Kotatsu-Redo (version récente) : lecteur double-pages, mode webtoon, téléchargement offline, gestion de bibliothèque avec favoris, historique, etc.
-· Assurez la compatibilité Android 8+ (API 26+) et une bonne performance.
+· Assurez la compatibilité Android 13+ (API 33+) et une bonne performance.
 
 5. Contraintes de qualité
 
